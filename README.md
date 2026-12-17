@@ -1,6 +1,6 @@
 # Titre de la série: 
 
-Phrase choc : ...
+Phrase choc : Quand la lune se lève, personne n'est à l'abri
 
 - Type de projet : série (prise de vue en animation)
 - Auteur : Megan Paz Rosete
